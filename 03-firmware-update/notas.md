@@ -45,3 +45,10 @@ for (; uVar16 < uVar9; uVar16 = uVar16 + 0x400) {
 ## Arquivos
 - `trecho_update.c`
 - `FUN_08000d90.c` (código completo)
+
+
+<div align="center">
+  <img src="https://i.imgur.com/VGTW7rm.png" width="100%">
+</div>
+
+
