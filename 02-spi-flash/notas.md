@@ -26,4 +26,15 @@ Sem nenhum `cmp`/`and` de range antes do envio.
 - `FUN_0800d526_read.c`
 - `FUN_0800d566_write.c`
 - `FUN_0800d644_erase.c`
-- prints Ghidra (já capturados)
+
+<div align="center">
+  <img src="https://i.imgur.com/x13Mtcc.png" width="100%">
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://i.imgur.com/IO2G8hu.png" width="49%">
+  <img src="https://i.imgur.com/oPqdOm1.png" width="49%">
+</div>
+
