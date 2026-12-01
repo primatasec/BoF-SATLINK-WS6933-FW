@@ -24,6 +24,6 @@ receptor Satlink WS-6933 (localizador/medidor de satélite).
 - `evidencias/`
 - `disclosure/`
 
-div align="center"
-img src="[https://desblogada.files.wordpress.co...](https://github.com/user-attachments/assets/dcf73bb1-2c9e-4acf-9870-226cecab1221)" width="0px" /
-/div
+<div align="center"
+img src="https://github.com/user-attachments/assets/dcf73bb1-2c9e-4acf-9870-226cecab1221" width="0px" /
+</div>
