@@ -15,11 +15,6 @@ Print Ghidra confirma a assinatura sem parâmetro de tamanho.
 - [x] Chamada em `FUN_080061ec` copia para buffer de 40 bytes (`DAT_080065bc`).
 - [x] Estrutura interna do registro: nome (0x00–0x11), freq (0x11–0x17), freq2 (0x17–0x22), longitude (0x22–0x28).
 
-## Pendente
-- [ ] `FUN_080061ec` copia **strings fixas do firmware** (defaults), não input.
-- [ ] Falta analisar bloco `0x08006226` (provável editor de nome).
-- [ ] Confirmar se há checagem de tamanho antes da chamada no editor.
-
 ## Arquivos
 - `FUN_0801553c.c`
 - `FUN_080061ec.c`
