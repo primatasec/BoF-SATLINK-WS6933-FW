@@ -19,3 +19,13 @@ Print Ghidra confirma a função simples.
 
 ## Observação
 `FUN_080060a6` **não é vulnerabilidade** — é só cálculo de offset.
+
+
+
+<br>
+
+<div align="center">
+  <img src="https://i.imgur.com/gTesLoH.png" width="49%">
+  <img src="https://i.imgur.com/BohY4Ug.png" width="49%">
+</div>
+
