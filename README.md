@@ -26,8 +26,16 @@ receptor Satlink WS-6933 (localizador/medidor de satélite).
 
 
 
+
 <div align="center">
-  <img src="https://i.imgur.com/nDkLr8Q.png" width="45%">
+  <img src="https://i.imgur.com/nDkLr8Q.png" width="100%">
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://i.imgur.com/qH5Yfm1.png" width="49%">
+  <img src="https://i.imgur.com/adghv3f.png" width="49%">
 </div>
 
 <br>
