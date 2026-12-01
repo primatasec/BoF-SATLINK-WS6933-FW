@@ -6,7 +6,7 @@ receptor Satlink WS-6933 (localizador/medidor de satélite).
 - **Status:** CVE em processo de atribuição (CAN-2026-2045878)
 - **Disclosure:** responsável, em andamento com o fabricante
 - **Última atualização:** 2026-11-30
-- **Firmware analisado:** v9.6 (prints Ghidra)
+- **Firmware analisado:** v9.6 
 - **Ghidra:** 12.2
 
 ## Resumo dos achados
