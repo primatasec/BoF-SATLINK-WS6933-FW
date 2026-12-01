@@ -1,0 +1,2 @@
+# Hash do binário NÃO será armazenado neste repositório.
+# O binário não deve ser commitado.

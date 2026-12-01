@@ -1,0 +1,9 @@
+# Nunca commitar o binário do firmware
+*.bin
+*.hex
+*.elf
+
+# Temporários
+*.tmp
+.DS_Store
+Thumbs.db
