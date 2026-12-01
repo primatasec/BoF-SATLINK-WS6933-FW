@@ -20,7 +20,7 @@ Sem nenhum `cmp`/`and` de range antes do envio.
 - [x] Comandos SPI corretos (0x03 / 0x02 / 0x20).
 
 ## Pendente
-- [ ] Teste prático com hardware (endereço fora do range) — aparelho recuperável.
+- [ ] Teste prático com hardware 
 
 ## Arquivos
 - `FUN_0800d526_read.c`
