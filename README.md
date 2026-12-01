@@ -1,6 +1,6 @@
 # Satlink WS-6933 — Zero Day
 
-Repositório privado de documentação técnica do achado de vulnerabilidades no
+Repositório de documentação técnica do achado de vulnerabilidades no
 receptor Satlink WS-6933 (localizador/medidor de satélite).
 
 - **Status:** CVE em processo de atribuição (CAN-2026-2045878)
