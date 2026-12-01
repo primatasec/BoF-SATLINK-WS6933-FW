@@ -1,4 +1,4 @@
-# Satlink WS-6933 — Zero Day no Firmware 
+# Satlink WS-6933 — Análise de Firmware (Privado)
 
 Repositório privado de documentação técnica do achado de vulnerabilidades no
 receptor Satlink WS-6933 (localizador/medidor de satélite).
@@ -6,28 +6,23 @@ receptor Satlink WS-6933 (localizador/medidor de satélite).
 - **Status:** CVE em processo de atribuição (CAN-2026-2045878)
 - **Disclosure:** responsável, em andamento com o fabricante
 - **Última atualização:** 2026-11-30
+- **Firmware analisado:** v9.6 (prints Ghidra)
 
 ## Resumo dos achados
 
-1. **Buffer Overflow** — rotina `strcpy`-like (`FUN_0801553c`) sem parâmetro de
-   tamanho, usada para copiar dados para o registro de 40 bytes na SPI Flash.
-   Função insegura confirmada (CWE-120); explorabilidade via input do usuário
-   em verificação final.
-2. **SPI Flash sem validação de endereço** — `FUN_0800d526` (Read),
-   `FUN_0800d566` (Write), `FUN_0800d644` (Erase) enviam o endereço recebido
-   direto ao SPI, sem `cmp`/`and` de range.
-3. **Firmware Update sem checagem** — o endereço de destino é montado a partir
-   de bytes recebidos pela interface do PC, sem validação de range.
+1. **Buffer Overflow** — `FUN_0801553c` é `strcpy`-like sem parâmetro de tamanho. Insegura confirmada (CWE-120); explorabilidade via input do usuário ainda em verificação.
+2. **SPI Flash sem validação de endereço** — `FUN_0800d526` (Read), `FUN_0800d566` (Write), `FUN_0800d644` (Erase) enviam o endereço recebido direto ao SPI, sem `cmp`/`and` de range. **Confirmado (código + prints).**
+3. **Firmware Update sem checagem** — na `FUN_08000d90` (main loop), o endereço inicial/final do update é montado direto dos bytes recebidos do PC (`DAT_0800190c`), sem validação. **Confirmado.**
 
 ## Estrutura
 
-- `01-buffer-overflow/` — FUN_0801553c, XREFs, análise
-- `02-spi-flash/` — Read/Write/Erase, prints, notas
-- `03-firmware-update/` — main_loop, fluxo de update
-- `04-satelite-list/` — FUN_080060a6, estrutura de 40 bytes, mapa da flash
-- `evidencias/` — hash do binário, versões testadas, ambiente
-- `testes/` — scripts e resultados (se houver)
-- `disclosure/` — contato com fabricante, timeline
+- `01-buffer-overflow/`
+- `02-spi-flash/`
+- `03-firmware-update/`
+- `04-satelite-list/`
+- `evidencias/`
+- `testes/`
+- `disclosure/`
 
 ## Pendências
 
