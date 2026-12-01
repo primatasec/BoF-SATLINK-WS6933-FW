@@ -23,4 +23,8 @@ Print Ghidra confirma a assinatura sem parâmetro de tamanho.
 ## Arquivos
 - `FUN_0801553c.c`
 - `FUN_080061ec.c`
-- prints Ghidra (a adicionar na pasta)
+
+<div align="center">
+  <img src="https://i.imgur.com/NLoVzKY.png" width="49%">
+  <img src="https://i.imgur.com/tnralnz.png" width="49%">
+</div>
