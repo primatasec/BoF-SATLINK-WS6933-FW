@@ -22,9 +22,5 @@ receptor Satlink WS-6933 (localizador/medidor de satélite).
 - `03-firmware-update/`
 - `04-satelite-list/`
 - `evidencias/`
-- `testes/`
 - `disclosure/`
 
-## Pendências
-
-Ver `TODO.md`.
