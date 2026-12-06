@@ -21,7 +21,7 @@ Repositório de documentação técnica das vulnerabilidades identificadas no re
 
 ## Resumo dos Achados
 
-1. **Buffer Overflow (CWE-120)** — A função `FUN_0801553c` atua como um `strcpy` sem limite de tamanho. A falha é confirmada, permitindo corrupção de memória (DoS) e, potencialmente, controle de fluxo de execução (RCE em análise).
+1. **Buffer Overflow (CWE-120)** — A função `FUN_0801553c` atua como um `strcpy` sem limite de tamanho. A falha é confirmada, permitindo corrupção de memória e, potencialmente, controle de fluxo de execução (RCE em análise).
 2. **SPI Flash sem Validação de Endereço (CWE-1284)** — As funções `FUN_0800d526` (Read), `FUN_0800d566` (Write) e `FUN_0800d644` (Erase) enviam o endereço recebido diretamente ao barramento SPI, sem checagem de range (`cmp`/`and`). **Confirmado (código + prints).**
 3. **Firmware Update sem Checagem (CWE-494)** — Na `FUN_08000d90` (main loop), o endereço inicial e final do update é montado diretamente a partir dos bytes recebidos da interface do PC (`DAT_0800190c`), sem validação de integridade ou assinatura. **Confirmado.**
 
@@ -36,4 +36,3 @@ O Satlink WS-6933 é amplamente utilizado por instaladores de antenas no mercado
 - `/01-buffer-overflow`: Código decompilado e análise do `strcpy` vulnerável.
 - `/02-spi-flash`: Código decompilado das rotinas de Read/Write/Erase.
 - `/03-firmware-update`: Código decompilado do loop principal de atualização.
-- `/disclosure`: Tentativas de contato com o fabricante e timeline de divulgação.
