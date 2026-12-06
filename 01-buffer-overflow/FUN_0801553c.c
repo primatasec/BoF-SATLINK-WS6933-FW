@@ -1,7 +1,3 @@
-// FUN_0801553c — strcpy-like sem limite de tamanho
-// Confirmado: sem parâmetro de tamanho, sem cmp de limite
-// Print Ghidra: assinatura void FUN_0801553c(uint *param_1, uint *param_2)
-void FUN_0801553c(uint *param_1,uint *param_2)
 {
   char cVar1;
   char *pcVar2;
