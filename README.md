@@ -4,8 +4,7 @@ Repositório de documentação técnica das vulnerabilidades identificadas no re
 
 ## Status de Divulgação
 - **CVE:** Em processo de atribuição (`CAN-2026-2045878`).
-- **Divulgação:** Responsável, em andamento com os distribuidores oficiais (detalhes em `disclosure/timeline.md`).
-- **Última atualização:** 2026-12-05.
+- **Divulgação:** Responsável, em andamento com os distribuidores oficiais.
 - **Firmware analisado:** v9.6.
 - **Ferramentas:** Ghidra 12.2.
 
