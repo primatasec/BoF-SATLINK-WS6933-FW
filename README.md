@@ -1,5 +1,4 @@
-# Satlink WS-6933 — Zero Day
-
+# Satlink WS-6933 — BoF
 Repositório de documentação técnica do achado de vulnerabilidades no
 receptor Satlink WS-6933 (localizador/medidor de satélite).
 
